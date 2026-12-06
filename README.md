@@ -6,7 +6,7 @@ Solve basic mathematical equation for students such as addition, subtraction, mu
 
 1. Clone this repository to your computer:
 
-git clone https://github.com/jfcaabaydev/calculator
+git clone https://github.com/franstech09/calculator
 
 2. Open the index.html file in a web browser to run the calculator.
 
